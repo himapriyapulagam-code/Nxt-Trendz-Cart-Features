@@ -1,0 +1,21 @@
+.cart-summary-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.order-total {
+  font-size: 24px;
+}
+
+.total-items {
+  color: #616e7c;
+}
+
+.checkout-button {
+  background-color: #0b69ff;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
